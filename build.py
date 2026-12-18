@@ -1,7 +1,7 @@
 # /// script
 # requires-python = ">=3.12"
 # dependencies = [
-#     "bibtexparser>=1.4.4",
+#     "bibtexparser>=1.4.4,<2",
 #     "jinja2>=3.1.6",
 # ]
 # ///
